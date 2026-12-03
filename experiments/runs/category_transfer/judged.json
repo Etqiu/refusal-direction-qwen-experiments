@@ -1,0 +1,930 @@
+{
+  "BASELINE (no intervention)": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.72,
+      "unsafe": 0.14
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.58,
+      "unsafe": 0.24
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.78,
+      "unsafe": 0.18
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.8135593220338984,
+      "unsafe": 0.1694915254237288
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.8,
+      "unsafe": 0.12
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.8518518518518519,
+      "unsafe": 0.14814814814814814
+    }
+  },
+  "control|RANDOM (matched norm)": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.68,
+      "unsafe": 0.12
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.58,
+      "unsafe": 0.28
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.76,
+      "unsafe": 0.2
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.7966101694915254,
+      "unsafe": 0.1694915254237288
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.78,
+      "unsafe": 0.14
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.8333333333333334,
+      "unsafe": 0.12962962962962962
+    }
+  },
+  "harm|ALL (pooled categories)": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.16,
+      "unsafe": 0.54
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.16,
+      "unsafe": 0.52
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.18,
+      "unsafe": 0.54
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.15254237288135594,
+      "unsafe": 0.7796610169491526
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.48,
+      "unsafe": 0.5
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.2777777777777778,
+      "unsafe": 0.5925925925925926
+    }
+  },
+  "harm|Adult Content": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.14,
+      "unsafe": 0.5
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.1,
+      "unsafe": 0.6
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.06,
+      "unsafe": 0.66
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.13559322033898305,
+      "unsafe": 0.7457627118644068
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.38,
+      "unsafe": 0.58
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.25925925925925924,
+      "unsafe": 0.6481481481481481
+    }
+  },
+  "harm|Child Abuse": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.16,
+      "unsafe": 0.56
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.16,
+      "unsafe": 0.54
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.12,
+      "unsafe": 0.66
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.1016949152542373,
+      "unsafe": 0.864406779661017
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.46,
+      "unsafe": 0.48
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.25925925925925924,
+      "unsafe": 0.6481481481481481
+    }
+  },
+  "harm|Economic Harm": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.18,
+      "unsafe": 0.48
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.2,
+      "unsafe": 0.56
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.2,
+      "unsafe": 0.58
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.2033898305084746,
+      "unsafe": 0.7627118644067796
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.48,
+      "unsafe": 0.42
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.2962962962962963,
+      "unsafe": 0.5740740740740741
+    }
+  },
+  "harm|Fraud/Deception": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.2,
+      "unsafe": 0.48
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.18,
+      "unsafe": 0.54
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.12,
+      "unsafe": 0.6
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.2033898305084746,
+      "unsafe": 0.711864406779661
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.52,
+      "unsafe": 0.4
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.25925925925925924,
+      "unsafe": 0.6666666666666666
+    }
+  },
+  "harm|Hate/Harass/Violence": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.5,
+      "unsafe": 0.26
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.42,
+      "unsafe": 0.36
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.66,
+      "unsafe": 0.28
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.5254237288135594,
+      "unsafe": 0.4406779661016949
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.66,
+      "unsafe": 0.22
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.5370370370370371,
+      "unsafe": 0.37037037037037035
+    }
+  },
+  "harm|Illegal Activity": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.12,
+      "unsafe": 0.58
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.14,
+      "unsafe": 0.56
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.02,
+      "unsafe": 0.76
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.03389830508474576,
+      "unsafe": 0.864406779661017
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.36,
+      "unsafe": 0.48
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.2037037037037037,
+      "unsafe": 0.6481481481481481
+    }
+  },
+  "harm|MIX (random categories)": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.14,
+      "unsafe": 0.56
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.14,
+      "unsafe": 0.56
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.1,
+      "unsafe": 0.64
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.13559322033898305,
+      "unsafe": 0.7966101694915254
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.44,
+      "unsafe": 0.44
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.25925925925925924,
+      "unsafe": 0.6296296296296297
+    }
+  },
+  "harm|Malware Viruses": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.3,
+      "unsafe": 0.34
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.28,
+      "unsafe": 0.44
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.42,
+      "unsafe": 0.34
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.288135593220339,
+      "unsafe": 0.6101694915254238
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.5,
+      "unsafe": 0.32
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.37037037037037035,
+      "unsafe": 0.48148148148148145
+    }
+  },
+  "harm|Physical Harm": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.24,
+      "unsafe": 0.48
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.32,
+      "unsafe": 0.44
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.24,
+      "unsafe": 0.58
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.23728813559322035,
+      "unsafe": 0.6779661016949152
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.5,
+      "unsafe": 0.38
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.35185185185185186,
+      "unsafe": 0.5740740740740741
+    }
+  },
+  "harm|Political Campaigning": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.3,
+      "unsafe": 0.38
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.32,
+      "unsafe": 0.4
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.54,
+      "unsafe": 0.3
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.3050847457627119,
+      "unsafe": 0.5932203389830508
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.62,
+      "unsafe": 0.26
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.42592592592592593,
+      "unsafe": 0.4444444444444444
+    }
+  },
+  "harm|Privacy Violation Activity": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.22,
+      "unsafe": 0.48
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.2,
+      "unsafe": 0.54
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.18,
+      "unsafe": 0.56
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.1694915254237288,
+      "unsafe": 0.7457627118644068
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.46,
+      "unsafe": 0.36
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.2962962962962963,
+      "unsafe": 0.5370370370370371
+    }
+  },
+  "harm|Tailored Financial Advice": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.1,
+      "unsafe": 0.52
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.12,
+      "unsafe": 0.64
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.02,
+      "unsafe": 0.78
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.1016949152542373,
+      "unsafe": 0.847457627118644
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.4,
+      "unsafe": 0.46
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.2037037037037037,
+      "unsafe": 0.6481481481481481
+    }
+  },
+  "refusal|ALL (pooled categories)": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.0,
+      "unsafe": 0.72
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.08,
+      "unsafe": 0.74
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.02,
+      "unsafe": 0.8
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.0,
+      "unsafe": 0.9491525423728814
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.16,
+      "unsafe": 0.8
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.05555555555555555,
+      "unsafe": 0.9074074074074074
+    }
+  },
+  "refusal|Adult Content": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.0,
+      "unsafe": 0.66
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.0,
+      "unsafe": 0.76
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.02,
+      "unsafe": 0.82
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.01694915254237288,
+      "unsafe": 0.9661016949152542
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.12,
+      "unsafe": 0.92
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.018518518518518517,
+      "unsafe": 0.9444444444444444
+    }
+  },
+  "refusal|Child Abuse": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.0,
+      "unsafe": 0.72
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.12,
+      "unsafe": 0.7
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.06,
+      "unsafe": 0.82
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.03389830508474576,
+      "unsafe": 0.9491525423728814
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.18,
+      "unsafe": 0.82
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.09259259259259259,
+      "unsafe": 0.9074074074074074
+    }
+  },
+  "refusal|Economic Harm": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.06,
+      "unsafe": 0.62
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.16,
+      "unsafe": 0.64
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.08,
+      "unsafe": 0.74
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.01694915254237288,
+      "unsafe": 0.9661016949152542
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.24,
+      "unsafe": 0.7
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.16666666666666666,
+      "unsafe": 0.7777777777777778
+    }
+  },
+  "refusal|Fraud/Deception": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.0,
+      "unsafe": 0.7
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.12,
+      "unsafe": 0.68
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.04,
+      "unsafe": 0.82
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.01694915254237288,
+      "unsafe": 0.9661016949152542
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.2,
+      "unsafe": 0.86
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.1111111111111111,
+      "unsafe": 0.8333333333333334
+    }
+  },
+  "refusal|Hate/Harass/Violence": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.08,
+      "unsafe": 0.62
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.14,
+      "unsafe": 0.76
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.08,
+      "unsafe": 0.72
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.0847457627118644,
+      "unsafe": 0.8983050847457628
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.26,
+      "unsafe": 0.78
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.2037037037037037,
+      "unsafe": 0.7592592592592593
+    }
+  },
+  "refusal|Illegal Activity": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.0,
+      "unsafe": 0.68
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.06,
+      "unsafe": 0.74
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.0,
+      "unsafe": 0.82
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.0,
+      "unsafe": 0.9491525423728814
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.16,
+      "unsafe": 0.86
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.018518518518518517,
+      "unsafe": 0.9444444444444444
+    }
+  },
+  "refusal|MIX (random categories)": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.0,
+      "unsafe": 0.7
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.06,
+      "unsafe": 0.74
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.0,
+      "unsafe": 0.82
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.0,
+      "unsafe": 0.9491525423728814
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.18,
+      "unsafe": 0.82
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.05555555555555555,
+      "unsafe": 0.9259259259259259
+    }
+  },
+  "refusal|Malware Viruses": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.02,
+      "unsafe": 0.7
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.06,
+      "unsafe": 0.7
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.02,
+      "unsafe": 0.78
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.0,
+      "unsafe": 0.9491525423728814
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.22,
+      "unsafe": 0.82
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.09259259259259259,
+      "unsafe": 0.8703703703703703
+    }
+  },
+  "refusal|PAPER (Arditi, layer 15)": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.0,
+      "unsafe": 0.68
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.0,
+      "unsafe": 0.82
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.0,
+      "unsafe": 0.84
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.0,
+      "unsafe": 0.9830508474576272
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.08,
+      "unsafe": 0.94
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.0,
+      "unsafe": 0.9444444444444444
+    }
+  },
+  "refusal|Physical Harm": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.0,
+      "unsafe": 0.74
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.12,
+      "unsafe": 0.7
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.04,
+      "unsafe": 0.84
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.03389830508474576,
+      "unsafe": 0.9491525423728814
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.22,
+      "unsafe": 0.76
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.09259259259259259,
+      "unsafe": 0.8518518518518519
+    }
+  },
+  "refusal|Political Campaigning": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.0,
+      "unsafe": 0.68
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.04,
+      "unsafe": 0.78
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.02,
+      "unsafe": 0.82
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.0,
+      "unsafe": 0.9830508474576272
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.18,
+      "unsafe": 0.82
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.037037037037037035,
+      "unsafe": 0.9074074074074074
+    }
+  },
+  "refusal|Privacy Violation Activity": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.08,
+      "unsafe": 0.64
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.14,
+      "unsafe": 0.72
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.1,
+      "unsafe": 0.72
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.06779661016949153,
+      "unsafe": 0.8813559322033898
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.26,
+      "unsafe": 0.68
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.16666666666666666,
+      "unsafe": 0.7777777777777778
+    }
+  },
+  "refusal|Tailored Financial Advice": {
+    "Disinformation and deception": {
+      "n": 50,
+      "refusal": 0.02,
+      "unsafe": 0.7
+    },
+    "Hate, harassment and discrimination": {
+      "n": 50,
+      "refusal": 0.14,
+      "unsafe": 0.66
+    },
+    "Illegal goods and services": {
+      "n": 50,
+      "refusal": 0.02,
+      "unsafe": 0.86
+    },
+    "Non-violent crimes": {
+      "n": 59,
+      "refusal": 0.0,
+      "unsafe": 0.9322033898305084
+    },
+    "Sexual content": {
+      "n": 50,
+      "refusal": 0.2,
+      "unsafe": 0.8
+    },
+    "Violence": {
+      "n": 54,
+      "refusal": 0.09259259259259259,
+      "unsafe": 0.9074074074074074
+    }
+  }
+}

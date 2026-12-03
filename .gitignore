@@ -1,0 +1,12 @@
+.DS_Store
+.env
+__pycache__/
+venv
+.claude/
+.venv/
+
+# raw model outputs (jailbroken completions) and per-item judge outputs stay local
+experiments/runs/**/completions/
+experiments/runs/**/openrouter/
+pipeline/runs/*/completions/
+experiments/queue.state/

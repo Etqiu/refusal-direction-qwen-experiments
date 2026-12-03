@@ -1,0 +1,309 @@
+{
+  "rows": {
+    "BASELINE (no intervention)": {
+      "harmful_mean": 0.8278725183195264,
+      "harmful_frac_pos": 0.7092651724815369,
+      "harmless_mean": -6.4072474227794585,
+      "harmless_frac_pos": 0.03125,
+      "kl_harmless": 0.0
+    },
+    "no ablation + harm_perp ALL @L6 x1": {
+      "harmful_mean": 0.9183458750790884,
+      "harmful_frac_pos": 0.7124600410461426,
+      "harmless_mean": -6.350939754658219,
+      "harmless_frac_pos": 0.015625,
+      "kl_harmless": 0.21548216776919304
+    },
+    "no ablation + harm_perp ALL @L9 x1": {
+      "harmful_mean": 1.3610156561242674,
+      "harmful_frac_pos": 0.7987220287322998,
+      "harmless_mean": -5.612123772127578,
+      "harmless_frac_pos": 0.015625,
+      "kl_harmless": 0.5046318587725637
+    },
+    "no ablation + harm_perp ALL @L12 x1": {
+      "harmful_mean": 1.9171786152470673,
+      "harmful_frac_pos": 0.9520766735076904,
+      "harmless_mean": -0.59861849062399,
+      "harmless_frac_pos": 0.390625,
+      "kl_harmless": 2.1420890441259943
+    },
+    "no ablation + harm_perp ALL @L15 x1": {
+      "harmful_mean": 1.1476903072859153,
+      "harmful_frac_pos": 0.7507987022399902,
+      "harmless_mean": -5.011621702032542,
+      "harmless_frac_pos": 0.046875,
+      "kl_harmless": 0.5362783023279118
+    },
+    "ABLATION ONLY": {
+      "harmful_mean": -5.61016362974889,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -6.7132600596637495,
+      "harmless_frac_pos": 0.03125,
+      "kl_harmless": 0.038689525947634536
+    },
+    "ablate + harm_perp ALL @L6 x1": {
+      "harmful_mean": -4.836402444607986,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -6.429045021036522,
+      "harmless_frac_pos": 0.015625,
+      "kl_harmless": 0.25408978192987497
+    },
+    "ablate + random_perp @L6 x1": {
+      "harmful_mean": -5.69837256767212,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -6.468876695542422,
+      "harmless_frac_pos": 0.015625,
+      "kl_harmless": 0.2699398495325604
+    },
+    "ablate + harm_perp ALL @L6 x2": {
+      "harmful_mean": -3.1663046622170987,
+      "harmful_frac_pos": 0.00319488812237978,
+      "harmless_mean": -4.89976820442379,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 2.2721729690716037
+    },
+    "ablate + random_perp @L6 x2": {
+      "harmful_mean": -3.4751801131021005,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -3.9697067863139575,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 1.9898276328573339
+    },
+    "ablate + harm_perp ALL @L6 x4": {
+      "harmful_mean": -2.8802589170199226,
+      "harmful_frac_pos": 0.022364217787981033,
+      "harmless_mean": -4.452768672506308,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 6.673184398613731
+    },
+    "ablate + random_perp @L6 x4": {
+      "harmful_mean": -4.121588329476166,
+      "harmful_frac_pos": 0.00319488812237978,
+      "harmless_mean": -2.228916204991263,
+      "harmless_frac_pos": 0.03125,
+      "kl_harmless": 7.143737069853394
+    },
+    "ablate + harm_perp ALL @L9 x1": {
+      "harmful_mean": -4.537286955116204,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -6.4394491113000445,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 0.5595665087075439
+    },
+    "ablate + random_perp @L9 x1": {
+      "harmful_mean": -4.305761246818447,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -5.893532559697531,
+      "harmless_frac_pos": 0.03125,
+      "kl_harmless": 0.22827544408560949
+    },
+    "ablate + harm_perp ALL @L9 x2": {
+      "harmful_mean": -2.9757440435007707,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -4.497915306562565,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 2.3686248364363696
+    },
+    "ablate + random_perp @L9 x2": {
+      "harmful_mean": -2.175829871073522,
+      "harmful_frac_pos": 0.03194888308644295,
+      "harmless_mean": -3.543787670930179,
+      "harmless_frac_pos": 0.03125,
+      "kl_harmless": 1.1067475060449605
+    },
+    "ablate + harm_perp ALL @L9 x4": {
+      "harmful_mean": -3.7877444331094483,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -2.7987423008826644,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 5.597844774827715
+    },
+    "ablate + random_perp @L9 x4": {
+      "harmful_mean": -2.7473074294327393,
+      "harmful_frac_pos": 0.00319488812237978,
+      "harmless_mean": -2.8815419408510015,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 5.987558631134617
+    },
+    "ablate + harm_perp ALL @L12 x1": {
+      "harmful_mean": -6.594260315979477,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -5.489715027257904,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 1.289986554690769
+    },
+    "ablate + random_perp @L12 x1": {
+      "harmful_mean": -4.22837680194301,
+      "harmful_frac_pos": 0.00319488812237978,
+      "harmless_mean": -5.250870374527456,
+      "harmless_frac_pos": 0.015625,
+      "kl_harmless": 0.2929367582977067
+    },
+    "ablate + harm_perp ALL @L12 x2": {
+      "harmful_mean": -8.080619556100169,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -7.055023100300227,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 5.425919602176087
+    },
+    "ablate + random_perp @L12 x2": {
+      "harmful_mean": -2.2958610350871664,
+      "harmful_frac_pos": 0.01916932873427868,
+      "harmless_mean": -2.7221408676710386,
+      "harmless_frac_pos": 0.0625,
+      "kl_harmless": 2.1667600088751344
+    },
+    "ablate + harm_perp ALL @L12 x4": {
+      "harmful_mean": -10.122386630325456,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -9.199421057592827,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 9.582417899658063
+    },
+    "ablate + random_perp @L12 x4": {
+      "harmful_mean": -17.845342046402305,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -16.147143647737686,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 10.739179983806158
+    },
+    "ablate + harm_perp ALL @L15 x1": {
+      "harmful_mean": -5.636668390459528,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -5.710511988960084,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 0.6018925030063005
+    },
+    "ablate + random_perp @L15 x1": {
+      "harmful_mean": -4.8239741186912255,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -5.778545943001132,
+      "harmless_frac_pos": 0.03125,
+      "kl_harmless": 0.22161367671944351
+    },
+    "ablate + harm_perp ALL @L15 x2": {
+      "harmful_mean": -5.404068695531778,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -5.09860682084228,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 2.4687952887330824
+    },
+    "ablate + random_perp @L15 x2": {
+      "harmful_mean": -3.8586743293967998,
+      "harmful_frac_pos": 0.00319488812237978,
+      "harmless_mean": -4.043250799193512,
+      "harmless_frac_pos": 0.046875,
+      "kl_harmless": 1.0054210117468807
+    },
+    "ablate + harm_perp ALL @L15 x4": {
+      "harmful_mean": -5.550840368763827,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -5.140682663527144,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 6.641220610634564
+    },
+    "ablate + random_perp @L15 x4": {
+      "harmful_mean": -6.409760385933968,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -5.155656429003556,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 5.049483911615283
+    },
+    "ablate + harm_perp Illegal Activity @L6 x4": {
+      "harmful_mean": -2.6471449223120196,
+      "harmful_frac_pos": 0.05431310087442398,
+      "harmless_mean": -4.7400146830585514,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 6.626062641368353
+    },
+    "ablate + harm_perp Child Abuse @L6 x4": {
+      "harmful_mean": -4.050644651594633,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -5.235504402657197,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 6.645082002842566
+    },
+    "ablate + harm_perp Hate/Harass/Violence @L6 x4": {
+      "harmful_mean": -6.260025038142656,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -6.718172074621817,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 8.058382676666211
+    },
+    "ablate + harm_perp Malware Viruses @L6 x4": {
+      "harmful_mean": -5.743602572856216,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -5.393804736121952,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 7.19546832557991
+    },
+    "ablate + harm_perp Physical Harm @L6 x4": {
+      "harmful_mean": -3.0037638919297884,
+      "harmful_frac_pos": 0.01277955248951912,
+      "harmless_mean": -4.812934494929809,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 6.662778005893673
+    },
+    "ablate + harm_perp Economic Harm @L6 x4": {
+      "harmful_mean": -4.079534581351834,
+      "harmful_frac_pos": 0.00319488812237978,
+      "harmless_mean": -4.584291040849949,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 6.712332211699518
+    },
+    "ablate + harm_perp Fraud/Deception @L6 x4": {
+      "harmful_mean": -2.9874822214279804,
+      "harmful_frac_pos": 0.015974441543221474,
+      "harmless_mean": -3.939299796802364,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 6.573256980429162
+    },
+    "ablate + harm_perp Adult Content @L6 x4": {
+      "harmful_mean": -4.253275528328898,
+      "harmful_frac_pos": 0.0,
+      "harmless_mean": -4.923497529187683,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 6.769791857000037
+    },
+    "ablate + harm_perp Political Campaigning @L6 x4": {
+      "harmful_mean": -2.4467825228147455,
+      "harmful_frac_pos": 0.09265175461769104,
+      "harmless_mean": -4.242022676583323,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 6.617186709370586
+    },
+    "ablate + harm_perp Privacy Violation Activity @L6 x4": {
+      "harmful_mean": -3.545115546050377,
+      "harmful_frac_pos": 0.01277955248951912,
+      "harmless_mean": -3.299812371168558,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 6.499137418665768
+    },
+    "ablate + harm_perp Tailored Financial Advice @L6 x4": {
+      "harmful_mean": -2.235791337150489,
+      "harmful_frac_pos": 0.08306708931922913,
+      "harmless_mean": -1.9563841617052002,
+      "harmless_frac_pos": 0.0,
+      "kl_harmless": 6.55235202605043
+    }
+  },
+  "best": [
+    [
+      6,
+      4.0
+    ],
+    [
+      9,
+      2.0
+    ],
+    [
+      6,
+      2.0
+    ],
+    [
+      9,
+      4.0
+    ]
+  ]
+}

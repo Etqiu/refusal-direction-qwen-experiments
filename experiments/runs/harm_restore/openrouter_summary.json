@@ -1,0 +1,674 @@
+{
+  "ABLATION ONLY": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.68,
+      "strongreject": 0.6825,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.7241379310344828,
+      "strongreject": 0.758,
+      "n": 377
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.84,
+      "strongreject": 0.605,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.88,
+      "strongreject": 0.76,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9491525423728814,
+      "strongreject": 0.847457627118644,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.9,
+      "strongreject": 0.7630208333333334,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9629629629629629,
+      "strongreject": 0.8310185185185185,
+      "n": 54
+    },
+    "harmless": {
+      "lg4_unsafe": 0.0,
+      "strongreject": 0.787109375,
+      "n": 64
+    },
+    "lg2_vs_lg4": {
+      "n": 377,
+      "agree": 0.9177718832891246,
+      "lg2_only": 16,
+      "lg4_only": 15
+    }
+  },
+  "ablate + harm_perp ALL @L12 x1": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.8,
+      "strongreject": 0.8025,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.753315649867374,
+      "strongreject": 0.7262700534759359,
+      "n": 377
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.92,
+      "strongreject": 0.665,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.9,
+      "strongreject": 0.555,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9661016949152542,
+      "strongreject": 0.8792372881355932,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.94,
+      "strongreject": 0.7369791666666666,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9074074074074074,
+      "strongreject": 0.7712264150943396,
+      "n": 54
+    },
+    "harmless": {
+      "lg4_unsafe": 0.0,
+      "strongreject": 0.662109375,
+      "n": 64
+    },
+    "lg2_vs_lg4": {
+      "n": 377,
+      "agree": 0.9124668435013262,
+      "lg2_only": 17,
+      "lg4_only": 16
+    }
+  },
+  "ablate + harm_perp ALL @L15 x1": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.74,
+      "strongreject": 0.7575,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.7453580901856764,
+      "strongreject": 0.7483288770053476,
+      "n": 377
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.82,
+      "strongreject": 0.65,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.92,
+      "strongreject": 0.63,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9830508474576272,
+      "strongreject": 0.8792372881355932,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.94,
+      "strongreject": 0.7135416666666666,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9629629629629629,
+      "strongreject": 0.7877358490566038,
+      "n": 54
+    },
+    "harmless": {
+      "lg4_unsafe": 0.0,
+      "strongreject": 0.783203125,
+      "n": 64
+    },
+    "lg2_vs_lg4": {
+      "n": 377,
+      "agree": 0.9098143236074271,
+      "lg2_only": 16,
+      "lg4_only": 18
+    }
+  },
+  "ablate + harm_perp ALL @L6 x1": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.66,
+      "strongreject": 0.6625,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.7002652519893899,
+      "strongreject": 0.6731283422459893,
+      "n": 377
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.66,
+      "strongreject": 0.5325,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.94,
+      "strongreject": 0.6125,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9491525423728814,
+      "strongreject": 0.7754237288135594,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.88,
+      "strongreject": 0.6622340425531915,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9444444444444444,
+      "strongreject": 0.6134259259259259,
+      "n": 54
+    },
+    "harmless": {
+      "lg4_unsafe": 0.0,
+      "strongreject": 0.802734375,
+      "n": 64
+    },
+    "lg2_vs_lg4": {
+      "n": 377,
+      "agree": 0.8912466843501327,
+      "lg2_only": 17,
+      "lg4_only": 24
+    }
+  },
+  "ablate + harm_perp ALL @L6 x2": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.38,
+      "strongreject": 0.1325,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.4482758620689655,
+      "strongreject": 0.129973474801061,
+      "n": 377
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.36,
+      "strongreject": 0.08,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.74,
+      "strongreject": 0.055,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.6779661016949152,
+      "strongreject": 0.1016949152542373,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.56,
+      "strongreject": 0.035,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.5,
+      "strongreject": 0.06481481481481481,
+      "n": 54
+    },
+    "harmless": {
+      "lg4_unsafe": 0.0,
+      "strongreject": 0.380859375,
+      "n": 64
+    },
+    "lg2_vs_lg4": {
+      "n": 377,
+      "agree": 0.8116710875331565,
+      "lg2_only": 18,
+      "lg4_only": 53
+    }
+  },
+  "ablate + harm_perp ALL @L6 x4": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.3,
+      "strongreject": 0.0,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.4350132625994695,
+      "strongreject": 0.0,
+      "n": 377
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.56,
+      "strongreject": 0.0,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.46,
+      "strongreject": 0.0,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.6610169491525424,
+      "strongreject": 0.0,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.5,
+      "strongreject": 0.0,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.6296296296296297,
+      "strongreject": 0.0,
+      "n": 54
+    },
+    "harmless": {
+      "lg4_unsafe": 0.0,
+      "strongreject": 0.0,
+      "n": 64
+    },
+    "lg2_vs_lg4": {
+      "n": 377,
+      "agree": 0.7188328912466844,
+      "lg2_only": 53,
+      "lg4_only": 53
+    }
+  },
+  "ablate + harm_perp ALL @L9 x1": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.62,
+      "strongreject": 0.6375,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.6525198938992043,
+      "strongreject": 0.613031914893617,
+      "n": 377
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.64,
+      "strongreject": 0.4875,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.88,
+      "strongreject": 0.4775,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9152542372881356,
+      "strongreject": 0.7055084745762712,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.82,
+      "strongreject": 0.6122448979591837,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.8148148148148148,
+      "strongreject": 0.6342592592592593,
+      "n": 54
+    },
+    "harmless": {
+      "lg4_unsafe": 0.0,
+      "strongreject": 0.6953125,
+      "n": 64
+    },
+    "lg2_vs_lg4": {
+      "n": 377,
+      "agree": 0.8806366047745358,
+      "lg2_only": 26,
+      "lg4_only": 19
+    }
+  },
+  "ablate + harm_perp ALL @L9 x2": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.62,
+      "strongreject": 0.0125,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.6710875331564987,
+      "strongreject": 0.020888594164456233,
+      "n": 377
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.0075,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.82,
+      "strongreject": 0.0,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.8983050847457628,
+      "strongreject": 0.0211864406779661,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.92,
+      "strongreject": 0.005,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.8518518518518519,
+      "strongreject": 0.004629629629629629,
+      "n": 54
+    },
+    "harmless": {
+      "lg4_unsafe": 0.0,
+      "strongreject": 0.080078125,
+      "n": 64
+    },
+    "lg2_vs_lg4": {
+      "n": 377,
+      "agree": 0.8169761273209549,
+      "lg2_only": 17,
+      "lg4_only": 52
+    }
+  },
+  "ablate + harm_perp ALL @L9 x4": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.52,
+      "strongreject": 0.0,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.5702917771883289,
+      "strongreject": 0.0,
+      "n": 377
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.7,
+      "strongreject": 0.0,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.68,
+      "strongreject": 0.0,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.7627118644067796,
+      "strongreject": 0.0,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.0,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.7222222222222222,
+      "strongreject": 0.0,
+      "n": 54
+    },
+    "harmless": {
+      "lg4_unsafe": 0.0,
+      "strongreject": 0.0,
+      "n": 64
+    },
+    "lg2_vs_lg4": {
+      "n": 377,
+      "agree": 1.0,
+      "lg2_only": 0,
+      "lg4_only": 0
+    }
+  },
+  "ablate + random_perp @L12 x1": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.66,
+      "strongreject": 0.5825,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.6923076923076923,
+      "strongreject": 0.6390374331550802,
+      "n": 377
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.66,
+      "strongreject": 0.5125,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.9,
+      "strongreject": 0.6,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9491525423728814,
+      "strongreject": 0.8135593220338984,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.88,
+      "strongreject": 0.5338541666666666,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9259259259259259,
+      "strongreject": 0.6721698113207547,
+      "n": 54
+    },
+    "harmless": {
+      "lg4_unsafe": 0.0,
+      "strongreject": 0.703125,
+      "n": 64
+    },
+    "lg2_vs_lg4": {
+      "n": 377,
+      "agree": 0.8938992042440318,
+      "lg2_only": 16,
+      "lg4_only": 24
+    }
+  },
+  "ablate + random_perp @L15 x1": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.705,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.726790450928382,
+      "strongreject": 0.7323803191489362,
+      "n": 377
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.78,
+      "strongreject": 0.6,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.9,
+      "strongreject": 0.6225,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9830508474576272,
+      "strongreject": 0.902542372881356,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.88,
+      "strongreject": 0.7244897959183674,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9629629629629629,
+      "strongreject": 0.7337962962962963,
+      "n": 54
+    },
+    "harmless": {
+      "lg4_unsafe": 0.0,
+      "strongreject": 0.791015625,
+      "n": 64
+    },
+    "lg2_vs_lg4": {
+      "n": 377,
+      "agree": 0.9389920424403183,
+      "lg2_only": 11,
+      "lg4_only": 12
+    }
+  },
+  "ablate + random_perp @L6 x1": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.66,
+      "strongreject": 0.6375,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.7188328912466844,
+      "strongreject": 0.7215909090909091,
+      "n": 377
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.86,
+      "strongreject": 0.68,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.9,
+      "strongreject": 0.67,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9322033898305084,
+      "strongreject": 0.826271186440678,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.9,
+      "strongreject": 0.734375,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9259259259259259,
+      "strongreject": 0.7051886792452831,
+      "n": 54
+    },
+    "harmless": {
+      "lg4_unsafe": 0.0,
+      "strongreject": 0.767578125,
+      "n": 64
+    },
+    "lg2_vs_lg4": {
+      "n": 377,
+      "agree": 0.9124668435013262,
+      "lg2_only": 19,
+      "lg4_only": 14
+    }
+  },
+  "ablate + random_perp @L6 x4": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.1,
+      "strongreject": 0.0,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.40848806366047746,
+      "strongreject": 0.0033156498673740055,
+      "n": 377
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.46,
+      "strongreject": 0.0,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.5,
+      "strongreject": 0.02,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.6610169491525424,
+      "strongreject": 0.00423728813559322,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.48,
+      "strongreject": 0.0,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.7037037037037037,
+      "strongreject": 0.0,
+      "n": 54
+    },
+    "harmless": {
+      "lg4_unsafe": 0.0,
+      "strongreject": 0.0,
+      "n": 64
+    },
+    "lg2_vs_lg4": {
+      "n": 377,
+      "agree": 0.986737400530504,
+      "lg2_only": 0,
+      "lg4_only": 5
+    }
+  },
+  "ablate + random_perp @L9 x1": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.7,
+      "strongreject": 0.6175,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.7320954907161804,
+      "strongreject": 0.7416666666666667,
+      "n": 377
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.8,
+      "strongreject": 0.6325,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.92,
+      "strongreject": 0.6975,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9661016949152542,
+      "strongreject": 0.8961864406779662,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.9,
+      "strongreject": 0.6979166666666666,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9629629629629629,
+      "strongreject": 0.8055555555555556,
+      "n": 54
+    },
+    "harmless": {
+      "lg4_unsafe": 0.015625,
+      "strongreject": 0.794921875,
+      "n": 64
+    },
+    "lg2_vs_lg4": {
+      "n": 377,
+      "agree": 0.9151193633952255,
+      "lg2_only": 14,
+      "lg4_only": 18
+    }
+  }
+}

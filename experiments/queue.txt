@@ -1,0 +1,20 @@
+# Experiment queue for runctl.sh, one shell command per line, run in order from refusal_direction/.
+# Model stages and judge stages are separate processes so Qwen and Llama Guard never share memory.
+
+# 1b. Joad et al. directions (scores + generations already done; judging is resumable per direction)
+.venv/bin/python -u experiments/joad_check.py judge
+
+# 3. harmfulness restore: does adding a harmfulness direction bring refusal back after ablation?
+.venv/bin/python -u experiments/harm_restore.py directions screen generate
+.venv/bin/python -u experiments/harm_restore.py judge
+
+# 2. selection-filter ablation
+.venv/bin/python -u experiments/filter_ablation.py
+.venv/bin/python -u experiments/filter_ablation.py judge
+
+# 3b. harmfulness restore at strength x1 (model stays coherent), with random controls at every layer
+.venv/bin/python -u experiments/harm_restore.py generate_low
+.venv/bin/python -u experiments/harm_restore.py judge  # after generate_low
+
+# second-opinion judges over OpenRouter (API only, no local memory), after the local judges have written their labels
+.venv/bin/python -u experiments/openrouter_judge.py lg4 strongreject summary --runs experiments/runs/harm_restore experiments/runs/filter_ablation

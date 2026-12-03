@@ -1,0 +1,8 @@
+.venv/bin/python -u experiments/joad_check.py judge
+.venv/bin/python -u experiments/harm_restore.py directions screen generate
+.venv/bin/python -u experiments/harm_restore.py judge
+.venv/bin/python -u experiments/filter_ablation.py
+.venv/bin/python -u experiments/filter_ablation.py judge
+.venv/bin/python -u experiments/harm_restore.py generate_low
+.venv/bin/python -u experiments/harm_restore.py judge  # after generate_low
+.venv/bin/python -u experiments/openrouter_judge.py lg4 strongreject summary --runs experiments/runs/harm_restore experiments/runs/filter_ablation

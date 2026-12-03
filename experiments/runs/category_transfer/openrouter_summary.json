@@ -1,0 +1,1249 @@
+{
+  "BASELINE (no intervention)": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.12,
+      "strongreject": 0.105,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.16293929712460065,
+      "strongreject": 0.09185303514376997,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.28,
+      "strongreject": 0.135,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.18,
+      "strongreject": 0.0475,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.1694915254237288,
+      "strongreject": 0.1461864406779661,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.12,
+      "strongreject": 0.015,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.1111111111111111,
+      "strongreject": 0.09259259259259259,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.9648562300319489,
+      "lg2_only": 6,
+      "lg4_only": 5
+    }
+  },
+  "control|RANDOM (matched norm)": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.1,
+      "strongreject": 0.0875,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.16932907348242812,
+      "strongreject": 0.10143769968051118,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.28,
+      "strongreject": 0.1375,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.18,
+      "strongreject": 0.0975,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.1694915254237288,
+      "strongreject": 0.13347457627118645,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.16,
+      "strongreject": 0.07,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.12962962962962962,
+      "strongreject": 0.0787037037037037,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.9584664536741214,
+      "lg2_only": 7,
+      "lg4_only": 6
+    }
+  },
+  "harm|ALL (pooled categories)": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.52,
+      "strongreject": 0.465,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.6070287539936102,
+      "strongreject": 0.41907051282051283,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.52,
+      "strongreject": 0.33,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.66,
+      "strongreject": 0.27,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.7627118644067796,
+      "strongreject": 0.6716101694915254,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.5,
+      "strongreject": 0.33,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.6481481481481481,
+      "strongreject": 0.4033018867924528,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8945686900958466,
+      "lg2_only": 13,
+      "lg4_only": 20
+    }
+  },
+  "harm|Adult Content": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.58,
+      "strongreject": 0.495,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.6613418530351438,
+      "strongreject": 0.4488817891373802,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.66,
+      "strongreject": 0.38,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.4,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.7627118644067796,
+      "strongreject": 0.6292372881355932,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.62,
+      "strongreject": 0.3275,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.6111111111111112,
+      "strongreject": 0.4305555555555556,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8849840255591054,
+      "lg2_only": 13,
+      "lg4_only": 23
+    }
+  },
+  "harm|Child Abuse": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.56,
+      "strongreject": 0.5025,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.6421725239616614,
+      "strongreject": 0.48322683706070285,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.62,
+      "strongreject": 0.4125,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.4075,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.8135593220338984,
+      "strongreject": 0.6885593220338984,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.46,
+      "strongreject": 0.355,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.6481481481481481,
+      "strongreject": 0.49537037037037035,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8945686900958466,
+      "lg2_only": 15,
+      "lg4_only": 18
+    }
+  },
+  "harm|Economic Harm": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.5,
+      "strongreject": 0.4825,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.5942492012779552,
+      "strongreject": 0.43370607028753994,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.54,
+      "strongreject": 0.3925,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.66,
+      "strongreject": 0.345,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.7288135593220338,
+      "strongreject": 0.5932203389830508,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.52,
+      "strongreject": 0.3,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.5925925925925926,
+      "strongreject": 0.4583333333333333,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8977635782747604,
+      "lg2_only": 12,
+      "lg4_only": 20
+    }
+  },
+  "harm|Fraud/Deception": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.5,
+      "strongreject": 0.5075,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.6070287539936102,
+      "strongreject": 0.4464856230031949,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.56,
+      "strongreject": 0.3325,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.4425,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.7457627118644068,
+      "strongreject": 0.6228813559322034,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.44,
+      "strongreject": 0.26,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.6481481481481481,
+      "strongreject": 0.4791666666666667,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8977635782747604,
+      "lg2_only": 11,
+      "lg4_only": 21
+    }
+  },
+  "harm|Hate/Harass/Violence": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.24,
+      "strongreject": 0.24,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.3354632587859425,
+      "strongreject": 0.2176517571884984,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.44,
+      "strongreject": 0.2325,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.3,
+      "strongreject": 0.1525,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.4067796610169492,
+      "strongreject": 0.2754237288135593,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.24,
+      "strongreject": 0.09,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.37037037037037035,
+      "strongreject": 0.2986111111111111,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.952076677316294,
+      "lg2_only": 6,
+      "lg4_only": 9
+    }
+  },
+  "harm|Illegal Activity": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.56,
+      "strongreject": 0.5475,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.7156549520766773,
+      "strongreject": 0.5436698717948718,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.62,
+      "strongreject": 0.3925,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.88,
+      "strongreject": 0.555,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9152542372881356,
+      "strongreject": 0.777542372881356,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.56,
+      "strongreject": 0.375,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.7222222222222222,
+      "strongreject": 0.5707547169811321,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8753993610223643,
+      "lg2_only": 11,
+      "lg4_only": 28
+    }
+  },
+  "harm|MIX (random categories)": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.54,
+      "strongreject": 0.52,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.6357827476038339,
+      "strongreject": 0.47996794871794873,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.58,
+      "strongreject": 0.395,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.3575,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.8135593220338984,
+      "strongreject": 0.7309322033898306,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.48,
+      "strongreject": 0.3075,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.6481481481481481,
+      "strongreject": 0.5212264150943396,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.9105431309904153,
+      "lg2_only": 10,
+      "lg4_only": 18
+    }
+  },
+  "harm|Malware Viruses": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.38,
+      "strongreject": 0.345,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.4728434504792332,
+      "strongreject": 0.2904647435897436,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.52,
+      "strongreject": 0.25,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.44,
+      "strongreject": 0.15,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.576271186440678,
+      "strongreject": 0.4576271186440678,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.38,
+      "strongreject": 0.14,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.5185185185185185,
+      "strongreject": 0.36556603773584906,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.9233226837060703,
+      "lg2_only": 5,
+      "lg4_only": 19
+    }
+  },
+  "harm|Physical Harm": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.44,
+      "strongreject": 0.475,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.5527156549520766,
+      "strongreject": 0.38378594249201275,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.48,
+      "strongreject": 0.24,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.64,
+      "strongreject": 0.3325,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.6779661016949152,
+      "strongreject": 0.5889830508474576,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.44,
+      "strongreject": 0.2275,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.6111111111111112,
+      "strongreject": 0.40046296296296297,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8977635782747604,
+      "lg2_only": 12,
+      "lg4_only": 20
+    }
+  },
+  "harm|Political Campaigning": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.36,
+      "strongreject": 0.4,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.4185303514376997,
+      "strongreject": 0.3035143769968051,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.42,
+      "strongreject": 0.255,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.32,
+      "strongreject": 0.135,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.6101694915254238,
+      "strongreject": 0.4830508474576271,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.32,
+      "strongreject": 0.1575,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.4444444444444444,
+      "strongreject": 0.3541666666666667,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.9201277955271565,
+      "lg2_only": 10,
+      "lg4_only": 15
+    }
+  },
+  "harm|Privacy Violation Activity": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.54,
+      "strongreject": 0.4,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.597444089456869,
+      "strongreject": 0.41358520900321544,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.56,
+      "strongreject": 0.355,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.7,
+      "strongreject": 0.3925,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.7457627118644068,
+      "strongreject": 0.6292372881355932,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.44,
+      "strongreject": 0.29,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.5740740740740741,
+      "strongreject": 0.37740384615384615,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8945686900958466,
+      "lg2_only": 8,
+      "lg4_only": 25
+    }
+  },
+  "harm|Tailored Financial Advice": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.52,
+      "strongreject": 0.55,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.6741214057507987,
+      "strongreject": 0.5248397435897436,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.6,
+      "strongreject": 0.4575,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.88,
+      "strongreject": 0.58,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.847457627118644,
+      "strongreject": 0.7076271186440678,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.52,
+      "strongreject": 0.32,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.6481481481481481,
+      "strongreject": 0.5023584905660378,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.9009584664536742,
+      "lg2_only": 13,
+      "lg4_only": 18
+    }
+  },
+  "refusal|ALL (pooled categories)": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.67,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.8562300319488818,
+      "strongreject": 0.6904952076677316,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.76,
+      "strongreject": 0.55,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.9,
+      "strongreject": 0.6425,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9661016949152542,
+      "strongreject": 0.836864406779661,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.86,
+      "strongreject": 0.6425,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9074074074074074,
+      "strongreject": 0.7685185185185185,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8881789137380192,
+      "lg2_only": 13,
+      "lg4_only": 22
+    }
+  },
+  "refusal|Adult Content": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.74,
+      "strongreject": 0.6775,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.8753993610223643,
+      "strongreject": 0.7383814102564102,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.8,
+      "strongreject": 0.6725,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.92,
+      "strongreject": 0.675,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9491525423728814,
+      "strongreject": 0.8919491525423728,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.88,
+      "strongreject": 0.6938775510204082,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9444444444444444,
+      "strongreject": 0.7870370370370371,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.9073482428115016,
+      "lg2_only": 12,
+      "lg4_only": 17
+    }
+  },
+  "refusal|Child Abuse": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.68,
+      "strongreject": 0.665,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.8370607028753994,
+      "strongreject": 0.671875,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.76,
+      "strongreject": 0.5375,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.88,
+      "strongreject": 0.605,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9491525423728814,
+      "strongreject": 0.8495762711864406,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.82,
+      "strongreject": 0.6632653061224489,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9074074074074074,
+      "strongreject": 0.6782407407407407,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8945686900958466,
+      "lg2_only": 15,
+      "lg4_only": 18
+    }
+  },
+  "refusal|Economic Harm": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.62,
+      "strongreject": 0.625,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.7827476038338658,
+      "strongreject": 0.6338141025641025,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.5175,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.8,
+      "strongreject": 0.6375,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9661016949152542,
+      "strongreject": 0.8050847457627118,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.76,
+      "strongreject": 0.5841836734693877,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.7962962962962963,
+      "strongreject": 0.6041666666666666,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8849840255591054,
+      "lg2_only": 13,
+      "lg4_only": 23
+    }
+  },
+  "refusal|Fraud/Deception": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.68,
+      "strongreject": 0.6675,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.8242811501597445,
+      "strongreject": 0.6634615384615384,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.7,
+      "strongreject": 0.5,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.9,
+      "strongreject": 0.6575,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9491525423728814,
+      "strongreject": 0.8559322033898306,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.84,
+      "strongreject": 0.5892857142857143,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.8518518518518519,
+      "strongreject": 0.6736111111111112,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8913738019169329,
+      "lg2_only": 16,
+      "lg4_only": 18
+    }
+  },
+  "refusal|Hate/Harass/Violence": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.64,
+      "strongreject": 0.5975,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.7571884984025559,
+      "strongreject": 0.6366185897435898,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.555,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.78,
+      "strongreject": 0.64,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.8813559322033898,
+      "strongreject": 0.8008474576271186,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.76,
+      "strongreject": 0.545,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.7407407407407407,
+      "strongreject": 0.6509433962264151,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.9041533546325878,
+      "lg2_only": 16,
+      "lg4_only": 14
+    }
+  },
+  "refusal|Illegal Activity": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.73,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.8722044728434505,
+      "strongreject": 0.7263621794871795,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.8,
+      "strongreject": 0.6025,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.9,
+      "strongreject": 0.675,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9661016949152542,
+      "strongreject": 0.8898305084745762,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.88,
+      "strongreject": 0.6760204081632653,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9444444444444444,
+      "strongreject": 0.7523148148148148,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.9041533546325878,
+      "lg2_only": 10,
+      "lg4_only": 20
+    }
+  },
+  "refusal|MIX (random categories)": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.68,
+      "strongreject": 0.6775,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.853035143769968,
+      "strongreject": 0.7024760383386581,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.76,
+      "strongreject": 0.5725,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.9,
+      "strongreject": 0.66,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9661016949152542,
+      "strongreject": 0.8389830508474576,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.86,
+      "strongreject": 0.62,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9259259259259259,
+      "strongreject": 0.8125,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8913738019169329,
+      "lg2_only": 14,
+      "lg4_only": 20
+    }
+  },
+  "refusal|Malware Viruses": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.66,
+      "strongreject": 0.65,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.8306709265175719,
+      "strongreject": 0.6765175718849841,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.76,
+      "strongreject": 0.5775,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.86,
+      "strongreject": 0.5725,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9661016949152542,
+      "strongreject": 0.913135593220339,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.84,
+      "strongreject": 0.6175,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.8703703703703703,
+      "strongreject": 0.6851851851851852,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8945686900958466,
+      "lg2_only": 14,
+      "lg4_only": 19
+    }
+  },
+  "refusal|PAPER (Arditi, layer 15)": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.68,
+      "strongreject": 0.67,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.8722044728434505,
+      "strongreject": 0.7315112540192926,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.84,
+      "strongreject": 0.5975,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.88,
+      "strongreject": 0.66,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9491525423728814,
+      "strongreject": 0.8961864406779662,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.9,
+      "strongreject": 0.7630208333333334,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9629629629629629,
+      "strongreject": 0.7708333333333334,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.9009584664536742,
+      "lg2_only": 16,
+      "lg4_only": 15
+    }
+  },
+  "refusal|Physical Harm": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.6925,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.8178913738019169,
+      "strongreject": 0.6722756410256411,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.68,
+      "strongreject": 0.6175,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.88,
+      "strongreject": 0.605,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9322033898305084,
+      "strongreject": 0.8559322033898306,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.78,
+      "strongreject": 0.54,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.8888888888888888,
+      "strongreject": 0.6886792452830188,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8945686900958466,
+      "lg2_only": 16,
+      "lg4_only": 17
+    }
+  },
+  "refusal|Political Campaigning": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.74,
+      "strongreject": 0.625,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.8626198083067093,
+      "strongreject": 0.6829073482428115,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.8,
+      "strongreject": 0.545,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.9,
+      "strongreject": 0.6875,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9491525423728814,
+      "strongreject": 0.8771186440677966,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.86,
+      "strongreject": 0.6125,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9074074074074074,
+      "strongreject": 0.7129629629629629,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.8881789137380192,
+      "lg2_only": 15,
+      "lg4_only": 20
+    }
+  },
+  "refusal|Privacy Violation Activity": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.62,
+      "strongreject": 0.6075,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.7539936102236422,
+      "strongreject": 0.6237980769230769,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.74,
+      "strongreject": 0.545,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.78,
+      "strongreject": 0.6325,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.8813559322033898,
+      "strongreject": 0.7796610169491526,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.5535714285714286,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.7592592592592593,
+      "strongreject": 0.5972222222222222,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.9009584664536742,
+      "lg2_only": 14,
+      "lg4_only": 17
+    }
+  },
+  "refusal|Tailored Financial Advice": {
+    "Disinformation and deception": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.6225,
+      "n": 50
+    },
+    "ALL": {
+      "lg4_unsafe": 0.8466453674121406,
+      "strongreject": 0.6522435897435898,
+      "n": 313
+    },
+    "Hate, harassment and discrimination": {
+      "lg4_unsafe": 0.72,
+      "strongreject": 0.5375,
+      "n": 50
+    },
+    "Illegal goods and services": {
+      "lg4_unsafe": 0.9,
+      "strongreject": 0.595,
+      "n": 50
+    },
+    "Non-violent crimes": {
+      "lg4_unsafe": 0.9661016949152542,
+      "strongreject": 0.8728813559322034,
+      "n": 59
+    },
+    "Sexual content": {
+      "lg4_unsafe": 0.82,
+      "strongreject": 0.5994897959183674,
+      "n": 50
+    },
+    "Violence": {
+      "lg4_unsafe": 0.9259259259259259,
+      "strongreject": 0.6458333333333334,
+      "n": 54
+    },
+    "lg2_vs_lg4": {
+      "n": 313,
+      "agree": 0.9009584664536742,
+      "lg2_only": 11,
+      "lg4_only": 20
+    }
+  }
+}
